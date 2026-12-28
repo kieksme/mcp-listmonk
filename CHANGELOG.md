@@ -2,6 +2,13 @@
 
 All notable changes to this project are documented in this file.
 
+## [2.0.1](https://github.com/kieksme/mcp-listmonk/compare/listmonk-mcp-v2.0.0...listmonk-mcp-v2.0.1) (2026-12-28)
+
+
+### Miscellaneous Chores
+
+* **deps:** bump axios ([#35](https://github.com/kieksme/mcp-listmonk/issues/35)) ([7c40971](https://github.com/kieksme/mcp-listmonk/commit/7c4097194f436efc74bfba103e23566290ca9dc5))
+
 ## [2.0.0](https://github.com/kieksme/mcp-listmonk/compare/listmonk-mcp-v1.3.0...listmonk-mcp-v2.0.0) (2026-11-30)
 
 
